@@ -1,0 +1,54 @@
+<!-- templates/dashboard.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <h2>Audio Transcription</h2>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="grid">
+
+  <!-- UPLOAD -->
+  <div class="card">
+    <h3>Upload audio</h3>
+
+    <input type="file" id="file">
+
+    <button onclick="upload()">Transcribe</button>
+
+    <div id="jobStatus">Idle</div>
+  </div>
+
+  <!-- RESULT -->
+  <div class="card">
+    <h3>Result</h3>
+
+    <pre id="output">No data yet</pre>
+  </div>
+
+  <!-- USAGE -->
+  <div class="card">
+    <h3>Usage</h3>
+    <div id="usage"></div>
+  </div>
+
+  <!-- HISTORY -->
+  <div class="card wide">
+    <h3>History</h3>
+
+    <input id="search" placeholder="Search..." oninput="filterHistory()">
+
+    <div id="history"></div>
+  </div>
+
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
