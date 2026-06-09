@@ -1,0 +1,14 @@
+flask
+python-dotenv
+SQLAlchemy
+flask_sqlalchemy
+psycopg2-binary
+flask-jwt-extended
+
+marshmallow
+werkzeug
+flask-cors
+
+Flask-Mail
+gunicorn
+eventlet
